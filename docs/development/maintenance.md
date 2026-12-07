@@ -219,7 +219,7 @@ Each release contains five assets:
 | Asset | Contents |
 |---|---|
 | `minibookx-ctl-x86_64-linux` | Static executable used by the bootstrap |
-| `minibookx-ctl-X.Y.Z-<commit>-x86_64-unknown-linux-musl.tar.gz` | Executable, bootstrap script, configuration template, service, documentation, panel tools and notices |
+| `minibookx-ctl-X.Y.Z-<commit>-x86_64-unknown-linux-musl.tar.gz` | Executable, bootstrap script, configuration template, service, documentation, panel tools, Plasma widget and notices |
 | `minibookx-ctl-X.Y.Z-<commit>-sources.tar.gz` | Corresponding source, locked Cargo dependencies and pinned libdbus source |
 | `build-metadata.json` | Build and source identity |
 | `SHA256SUMS` | Checksums of the other four assets |

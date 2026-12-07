@@ -26,6 +26,7 @@ class ProvenanceTests(unittest.TestCase):
                 "docs/guide",
                 "contrib/vbt/tool",
                 "contrib/i915/rfc",
+                "contrib/kde/widget",
             ]
             for name in files + ["contrib/bios/setup-options.csv"]:
                 path = source / name
