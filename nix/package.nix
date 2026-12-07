@@ -20,6 +20,7 @@ rustPlatform.buildRustPackage {
       ../build.rs
       ../src
       ../config
+      ../contrib/kde
       ../packaging
       ../tests
       ../LICENSE
@@ -53,6 +54,9 @@ rustPlatform.buildRustPackage {
       --replace-fail /usr/local/bin/minibookx-ctl $out/bin/minibookx-ctl
     install -Dm644 config/presets.conf -t $out/share/doc/minibookx-ctl
     install -Dm644 LICENSE NOTICE THIRD_PARTY.md -t $out/share/doc/minibookx-ctl
+    # Optional read-only Plasma widget; Plasma finds it through share/plasma.
+    mkdir -p $out/share/plasma/plasmoids
+    cp -r contrib/kde/io.github.ishad0w.minibookxctl $out/share/plasma/plasmoids/
   '';
 
   meta = {

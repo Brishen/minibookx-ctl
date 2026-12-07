@@ -96,6 +96,7 @@ of maintained documentation.
 | [docs/guide/install.md](docs/guide/install.md) | Install, update, remove; runtime package commands by distribution |
 | [docs/guide/configuration.md](docs/guide/configuration.md) | Everyday fan/profile settings and optional power limits |
 | [docs/guide/tablet-mode.md](docs/guide/tablet-mode.md) | Linux tablet switch, GNOME/Mutter setup and other desktop integration |
+| [docs/guide/panel-widget.md](docs/guide/panel-widget.md) | Optional read-only Plasma panel/tray status widget |
 | [docs/guide/display.md](docs/guide/display.md) | 60 Hz setup, native initramfs inclusion, validation and rollback |
 | [docs/guide/boot.md](docs/guide/boot.md) | Orientation and persistent arguments; optional appearance tips |
 | [docs/guide/graphics.md](docs/guide/graphics.md) | Intel acceleration packages by distribution |
@@ -104,5 +105,6 @@ of maintained documentation.
 | [docs/hardware/](docs/hardware/) | Tested revision, EC, BIOS catalogue, charging and hardware evidence |
 | [docs/development/](docs/development/) | Architecture, builds, tests and releases |
 | [contrib/vbt/build_vbt.py](contrib/vbt/build_vbt.py) | Offline, identity-checked timing builder; does not install firmware |
+| [contrib/kde/](contrib/kde/) | Optional Plasma 6 widget that displays `--status`; not installed by the installer |
 | [contrib/bios/setup-options.csv](contrib/bios/setup-options.csv) | Static Setup catalogue; shipped with source, excluded from the runtime bundle |
 | [contrib/i915/](contrib/i915/) | Unbuilt developer RFC and its validation requirements; separate from the controller |

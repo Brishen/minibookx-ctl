@@ -56,7 +56,14 @@ SOURCE_DIRS = [
     "third-party",
     "nix",
 ]
-RUNTIME_DIRS = ["packaging", "config", "docs", "contrib/vbt", "contrib/i915"]
+RUNTIME_DIRS = [
+    "packaging",
+    "config",
+    "docs",
+    "contrib/vbt",
+    "contrib/i915",
+    "contrib/kde",
+]
 DENY_SUFFIXES = {".bin", ".cpio", ".rom", ".fd", ".aml", ".log", ".pyc"}
 
 

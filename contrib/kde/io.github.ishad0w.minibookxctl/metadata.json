@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "minibookx-ctl contributors"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Read-only fan, temperature and tablet status from minibookx-ctl",
+        "Icon": "temperature-normal",
+        "Id": "io.github.ishad0w.minibookxctl",
+        "License": "Apache-2.0",
+        "Name": "MiniBook X Controller",
+        "Version": "1.0",
+        "Website": "https://github.com/ishad0w/minibookx-ctl"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-NotificationAreaCategory": "Hardware"
+}

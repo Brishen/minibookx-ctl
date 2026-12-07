@@ -11,6 +11,7 @@ desktop and bootloader changes are manual.
 | Install, update or remove the utility | [Installation](guide/install.md) |
 | Change fan behavior or CPU power limits | [Configuration](guide/configuration.md) |
 | Use the laptop as a tablet | [Tablet mode and desktop setup](guide/tablet-mode.md) |
+| See fan and temperature status in the KDE panel | [Plasma panel widget](guide/panel-widget.md) |
 | Try 60 Hz or fix startup display corruption | [Display setup](guide/display.md) |
 | Correct screen, console or boot-menu orientation | [Boot settings](guide/boot.md) |
 | Check Intel video acceleration and packages | [Graphics](guide/graphics.md) |
